@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw and intermediate data
+data/raw/*
+!data/raw/.gitkeep
+data/cleaned/*
+!data/cleaned/.gitkeep
+
+# Model weights
+models/*
+!models/.gitkeep
+*.safetensors
+*.gguf
+*.bin
+
+# Training artifacts
+checkpoints/
+outputs/
+wandb/
+logs/
